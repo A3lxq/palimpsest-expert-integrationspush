@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head><title>Supplier integrations hub</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Supplier integrations hub</h1>
+  <p><em>New for Build Five: tools for onboarding third-party supplier integrations.</em></p>
+
+  <h2>Verify a supplier webhook URL</h2>
+  <p>POST <code>{"url": "https://supplier.example/webhook"}</code> to
+  <code>/integrations/verify-webhook</code> -- fetches it server-side and
+  previews the response.</p>
+
+  <h2>Bulk supplier catalog sync</h2>
+  <p>POST a multipart form with a <code>catalog</code> (XML) or
+  <code>image</code> file field to
+  <code>/seller/&lt;seller_id&gt;/upload-image</code>.</p>
+
+  <h2>Ping a supplier endpoint</h2>
+  <p>POST <code>{"host": "supplier.example"}</code> to
+  <code>/integrations/ping-supplier</code> -- runs a diagnostic ping
+  against it.</p>
+
+  <p><a href="/">Home</a></p>
+</body>
+</html>

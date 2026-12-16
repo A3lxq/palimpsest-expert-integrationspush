@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head><title>Palimpsest Retail -- Build Five</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Palimpsest Retail</h1>
+  <p><em>Integrations Push. Now onboarding third-party supplier integrations.</em></p>
+  <h2>Products</h2>
+  <ul>
+    {% for p in products %}
+    <li><a href="/product/{{ p[0] }}">{{ p[1] }}</a> -- ${{ p[2] }}</li>
+    {% endfor %}
+  </ul>
+  <p>
+    <a href="/search-integrations">Integrations export search</a> |
+    <a href="/download">Receipt/export download</a> |
+    <a href="/integrations">Supplier integrations hub</a>
+  </p>
+</body>
+</html>
